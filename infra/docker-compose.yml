@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18
+    container_name: estoque-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: estoque_dev
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app123
+    ports:
+      - "5432:5432"
+    volumes:
+      - estoque_pgdata:/var/lib/postgresql
+
+volumes:
+  estoque_pgdata:

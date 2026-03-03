@@ -52,3 +52,14 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# env
+**/.env
+
+# logs
+*.log
+
+# OS
+.DS_Store
+
+# Node / Flutter / .NET
